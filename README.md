@@ -184,14 +184,15 @@ The full methodology lives in [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md), incl
 
 ## Sibling skills
 
-- [**bug-echo**](https://github.com/Terryc21/bug-echo) — sibling-bug scan after a fix; companion skill
-- [**workflow-audit**](https://github.com/Terryc21/workflow-audit) — 5-layer SwiftUI behavioral flow audit
-- [**unforget**](https://github.com/Terryc21/unforget) — one-file deferred-work ledger
-- [**radar-suite**](https://github.com/Terryc21/radar-suite) — time-bomb and UI audits for iOS + macOS (its other radar skills were retired in November 2026; their data-coverage and CloudKit sharing checks now live in bug-prospector's Lens 4)
-- [**prompter**](https://github.com/Terryc21/prompter) — prompt rewriting before execution
-- [**skill-reviewer**](https://github.com/Terryc21/skill-reviewer) — candid reviews of other Claude Code skills
-- [**tutorial-creator**](https://github.com/Terryc21/tutorial-creator) — annotated tutorials from your codebase
-- [**sitrep**](https://github.com/Terryc21/sitrep) — Xcode workflow skills (formerly `xcode-workflow-skills`; retired November 2026)
+- [**bug-echo**](https://github.com/Terryc21/bug-echo): sibling-bug scan after a fix; companion skill
+- [**workflow-audit**](https://github.com/Terryc21/workflow-audit): 5-layer SwiftUI behavioral flow audit
+- [**unforget**](https://github.com/Terryc21/unforget): one-file deferred-work ledger
+- [**time-bomb**](https://github.com/Terryc21/time-bomb): Swift code that crashes on aged data
+- [**ui-enhancer**](https://github.com/Terryc21/ui-enhancer): screen-by-screen SwiftUI review. Both came from radar-suite, now archived; its retired skills' data-coverage and CloudKit sharing checks live in bug-prospector's Lens 4
+- [**prompter**](https://github.com/Terryc21/prompter): prompt rewriting before execution
+- [**skill-reviewer**](https://github.com/Terryc21/skill-reviewer): candid reviews of other Claude Code skills
+- [**tutorial-creator**](https://github.com/Terryc21/tutorial-creator): annotated tutorials from your codebase
+- [**sitrep**](https://github.com/Terryc21/sitrep): Xcode workflow skills (formerly `xcode-workflow-skills`; retired November 2026)
 
 ## Author
 
